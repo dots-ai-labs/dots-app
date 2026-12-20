@@ -1,0 +1,36 @@
+# Access: the holder gate and per-wallet limits
+
+DOTs has no accounts. Access to the chat is controlled by the holder gate and by rate limits. This page explains both in plain terms.
+
+## The holder gate
+
+To use the chat at dots.pm:
+
+1. Connect a wallet.
+2. Sign the ownership message the site presents. Signing is free and moves no funds.
+3. The server reads the wallet's $DOTs balance on Robinhood Chain.
+
+If the wallet holds at least 1 $DOTs, the chat opens. If it holds none, the chat stays closed and the site says so directly. There is no waitlist, no approval step, and no account to create.
+
+The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, the session closes at the next check.
+
+Notes on the gate:
+
+- The site never asks for a seed phrase or a private key. It only ever requests a signature.
+- One wallet, one session identity. The wallet address is the account.
+- Holding more tokens does not raise limits or unlock extra models. Every holder gets the same catalog and the same terms.
+
+## Per-wallet limits
+
+Inference is free, and free capacity is shared. To keep it shared fairly, the server enforces per-wallet rate limits:
+
+- Limits apply to request volume over rolling windows.
+- Limits are enforced server-side. They cannot be bypassed from the browser.
+- Limits are identical for every holder, regardless of balance size.
+- When a wallet reaches its limit, new requests wait until the window opens again. The chat shows the state instead of failing silently.
+
+The limits exist for one reason: the inference fund is paid from trading fees, and the fund has to serve every holder, not only the heaviest user. Exact thresholds are an operational parameter and are tuned to the fund's capacity; they are not part of the public specification and may change without a code release.
+
+## What this means in practice
+
+Hold 1 $DOTs and the chat is open, with the full 448 model catalog, at no per-use cost. Heavy use is paced by the rate limit. That pacing is what keeps the inference free for the next holder.
