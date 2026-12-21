@@ -1,6 +1,6 @@
 # Access: the holder gate and per-wallet limits
 
-DOTs has no accounts. Access to the chat is controlled by the holder gate and by rate limits. This page explains both in plain terms.
+DOTs has no accounts. Anyone can try the web chat with no wallet needed: the free trial is 50 messages per day. Unlimited use is controlled by the holder gate and by rate limits. This page explains both in plain terms.
 
 ![The DOTs chat artwork: a mercury drop deforming beside the chat panel](../assets/chat-art.png)
 
@@ -12,15 +12,15 @@ How access works, in one plate: signature sign-in, the balance check, and server
 
 ## The holder gate
 
-To use the chat at dots.pm:
+To get unlimited use in the chat at dots.pm:
 
 1. Connect a wallet.
 2. Sign the ownership message the site presents. Signing costs nothing and moves no funds.
 3. The server reads the wallet's $DOTs balance on Robinhood Chain.
 
-If the wallet holds at least 1 $DOTs, the chat is unlimited. If it holds none, the chat opens as a free trial of 50 messages per day. There is no waitlist, no approval step, and no account to create.
+If the wallet holds at least 1 $DOTs, the chat is unlimited. The free trial is available in the web chat with no wallet needed: 50 messages per day, with the full catalog, at no per-use cost. The API /v1 is holder-only. There is no waitlist, no approval step, and no account to create.
 
-The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, unlimited use ends at the next check and the wallet returns to the free trial of 50 messages per day.
+The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, unlimited use ends at the next check and use returns to the free trial of 50 messages per day.
 
 Notes on the gate:
 
@@ -41,4 +41,4 @@ The limits exist for one reason: the inference fund is paid from trading fees, a
 
 ## What this means in practice
 
-Connect a wallet and the chat is open as a free trial of 50 messages per day, with the full 448 model catalog, at no per-use cost. Hold 1 $DOTs and the limit is gone: unlimited use. Heavy use by trial wallets is paced by the daily limit. That pacing is what keeps the inference free for the next holder.
+Open the web chat and try DOTs with no wallet needed: the free trial is 50 messages per day, with the full 448 model catalog, at no per-use cost. Hold 1 $DOTs and the limit is gone: unlimited use. Heavy use by trial users is paced by the daily limit. That pacing is what keeps the inference free for the next holder.
