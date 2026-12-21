@@ -15,13 +15,13 @@ When a holder sends a message, the DOTs server runs it against the model the hol
 
 - The server holds the inference credential. The browser never sees it.
 - Each request is checked against the gate and the per-wallet rate limits before it reaches a model, so the fund is spent only on holder traffic.
-- Rate limits are enforced per wallet on the server, by model cost class, so heavy models remain available to the next wallet.
+- Rate limits are enforced per wallet on the server, by model cost class, so heavy models remain available to every holder.
 
 ## The gate
 
 Access is open to any wallet on Robinhood Chain (chain ID 4663): connect a wallet and get a free trial of 50 messages per day without holding $DOTs. Holding at least 1 $DOTs removes the limit (unlimited use).
 
-- Control of the wallet is proven by signing a message (`personal_sign`). The signature is verified on the server, so a client cannot fake a wallet.
+- Control of the wallet is proven by signing a message (`personal_sign`). The signature is verified on the server; it is not a transaction and moves no funds.
 - The balance is read from the chain when the session opens and re-checked while the session runs. If it drops below 1 $DOTs, unlimited use ends and the wallet returns to the free trial of 50 messages per day.
 - There are no accounts and no email. The wallet address is the only identity the protocol uses.
 
@@ -31,8 +31,8 @@ The gate design is documented in full in [security.md](security.md).
 
 **$DOTs token, Robinhood Chain (4663): published at token launch.**
 
-The $DOTs token is live on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca.
+The $DOTs token is live on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca. The address is also published on the site protocol page. Do not trust a $DOTs contract address from any other source.
 
 ## After launch
 
-After the token completes its launch phase on Pons, DOTs will apply for listing on Robinhood. Native listing changes nothing about the gate, the fee loop or inference.
+After the token completes its launch phase on Pons, DOTs will apply for listing on Robinhood. Native apps for macOS, Windows, and Linux, and mobile apps for Android and iOS, are on the roadmap; the full list is in [roadmap.md](roadmap.md).
