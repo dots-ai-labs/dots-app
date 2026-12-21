@@ -31,7 +31,7 @@ The gate design is documented in full in [security.md](security.md).
 
 **$DOTs token, Robinhood Chain (4663): published at token launch.**
 
-The token has not launched yet, so no contract address exists. The address will be published on this page and on the site protocol page at launch. Do not trust a $DOTs contract address from any other source.
+The $DOTs token is live on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca. The address is also published on the site protocol page. Do not trust a $DOTs contract address from any other source.
 
 ## After launch
 
