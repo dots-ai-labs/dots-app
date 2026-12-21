@@ -2,12 +2,20 @@
 
 DOTs has no accounts. Access to the chat is controlled by the holder gate and by rate limits. This page explains both in plain terms.
 
+![The DOTs chat artwork: a mercury drop deforming beside the chat panel](../assets/chat-art.png)
+
+The chat surface the gate opens: one conversation and the model picker, at dots.pm.
+
+![Access at DOTs: no accounts and no sign-up; sign in with a wallet signature, the gate checks the balance, and per-wallet limits run on the server](../assets/access.png)
+
+How access works, in one plate: signature sign-in, the balance check, and server-side limits.
+
 ## The holder gate
 
 To use the chat at dots.pm:
 
 1. Connect a wallet.
-2. Sign the ownership message the site presents. Signing is free and moves no funds.
+2. Sign the ownership message the site presents. Signing costs nothing and moves no funds.
 3. The server reads the wallet's $DOTs balance on Robinhood Chain.
 
 If the wallet holds at least 1 $DOTs, the chat opens. If it holds none, the chat stays closed and the site says so directly. There is no waitlist, no approval step, and no account to create.
@@ -17,7 +25,7 @@ The balance is re-checked on a schedule during an open session. If the balance f
 Notes on the gate:
 
 - The site never asks for a seed phrase or a private key. It only ever requests a signature.
-- One wallet, one session identity. The wallet address is the account.
+- One wallet, one session identity. The wallet is the only credential. There is no account.
 - Holding more tokens does not raise limits or unlock extra models. Every holder gets the same catalog and the same terms.
 
 ## Per-wallet limits
@@ -29,7 +37,7 @@ Inference is free, and free capacity is shared. To keep it shared fairly, the se
 - Limits are identical for every holder, regardless of balance size.
 - When a wallet reaches its limit, new requests wait until the window opens again. The chat shows the state instead of failing silently.
 
-The limits exist for one reason: the inference fund is paid from trading fees, and the fund has to serve every holder, not only the heaviest user. Exact thresholds are an operational parameter and are tuned to the fund's capacity; they are not part of the public specification and may change without a code release.
+The limits exist for one reason: the inference fund is paid from trading fees, and the fund has to serve every holder, not only the heaviest user. Exact thresholds are an operational parameter and are tuned to the fund's capacity; they are not part of the public specification and may change at any time.
 
 ## What this means in practice
 
