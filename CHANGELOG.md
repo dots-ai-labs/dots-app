@@ -2,6 +2,10 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-21: Access update: free trial
+
+DOTs is now open to try without the token: connect a wallet and get 50 free messages per day; holding 1+ $DOTs removes the limit (unlimited use). The gate, catalog (448 models, 57 providers) and fee model (4%: 3% inference fund, 1% Pons) are unchanged.
+
 ## 2026-12-21: Launch day status
 
 DOTs launched today, Monday, December 21, 2026, at 12:00 PM (America/Caracas), and the platform is stable. This entry records the verified state of the launch at the end of the launch window.
@@ -14,13 +18,13 @@ DOTs launched today, Monday, December 21, 2026, at 12:00 PM (America/Caracas), a
 
 ### Platform status
 
-- Chat, model catalog, holder gate and API are live and were verified at repeated checks through the launch window: the status endpoint reports the gate live on chain 4663, inference connected, and the full catalog of 448 models from 57 providers.
-- Every public page of dots.pm (home, protocol, docs, terms, privacy, models, developers, security) serves correctly, with the contract address published and no pre-launch wording remaining.
-- Free means free in production, as designed: no per-wallet usage caps, no accounts, no subscriptions, no per-use charges. Every holder uses the full catalog on the same terms, and the trading fees fund the inference.
+- Chat, model catalog, holder gate and API are live and were verified at repeated checks through the launch window.
+- Every public page of dots.pm (home, protocol, docs, terms, privacy, models, developers, security) serves correctly.
+- Free means free in production, as designed: no per-wallet usage caps, no accounts, no subscriptions, no per-message price.
 
 ### Documentation
 
-- All four repositories of the organization were updated on launch day: this application, the model catalog, the organization hub and the profile, with live status and the contract address throughout.
+- All four repositories of the organization were updated on launch day: this application, the model catalog, the token and the site.
 
 ## 2026-12-21: Launch
 
@@ -28,11 +32,11 @@ DOTs opens to holders.
 
 ### Added
 
-- Single-screen chat at dots.pm, open to wallets holding at least 1 $DOTs on Robinhood Chain. The first screen is the chat; there is no landing page.
-- Model picker with the full launch catalog: 448 models from 57 providers, every model available to every holder on the same terms.
-- Holder gate: connect a wallet, sign an ownership message, and hold at least 1 $DOTs to open the chat. Balance re-checked on a schedule during open sessions.
-- OpenAI-compatible API for holders, authenticated by wallet signature or session token, with runnable examples under [examples](examples/).
+- Single-screen chat at dots.pm, open to wallets holding at least 1 $DOTs on Robinhood Chain. The first screen is the chat.
+- Model picker with the full launch catalog: 448 models from 57 providers, every model available to every holder.
+- Holder gate: connect a wallet, sign an ownership message, and hold at least 1 $DOTs to open the chat.
+- OpenAI-compatible API for holders, authenticated by wallet signature or session token, with runnable examples in examples/.
 - Free means free: no per-wallet usage caps, equal for every holder.
 - Fee loop: trading $DOTs carries a 4% fee: 3% to the inference fund, 1% to Pons. The fund pays for holder inference.
-- Product documentation in this repository: access, fees, models, security, API reference, protocol, and roadmap under [docs](docs/).
-- Token contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca, published on the protocol page (https://dots.pm/protocol) and in [docs/protocol.md](docs/protocol.md).
+- Product documentation in this repository: access, fees, models, security, API reference, protocol, and roadmap, in docs/.
+- Token contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca, published on the protocol page of dots.pm and in docs/protocol.md of this repository.
