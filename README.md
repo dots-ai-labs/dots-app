@@ -41,6 +41,17 @@ The model picker open on the Anthropic group. The full catalog is 448 models fro
 
 Artwork of the DOTs chat surface: the mercury drop beside the conversation panel. The working product is the chat itself at [dots.pm](https://dots.pm).
 
+## How DOTs works
+
+![How DOTs works: connect your wallet, hold at least 1 $DOTs, chat free with every major model](assets/how-it-works.png)
+
+Three steps: connect, hold, chat. The gate and the per-wallet limits behind them are explained in [docs/access.md](docs/access.md).
+
+![The DOTs fee loop: trading carries a 4% fee, 3% to the inference fund and 1% to Pons; the fund pays for inference and holders chat free](assets/fee-loop.png)
+
+The fee loop: trading funds the inference that holders use for free. The full split is in the Fee split section of this page and in [docs/protocol.md](docs/protocol.md).
+
+
 ## Features
 
 - **Chat first.** The first screen is the chat. There is no landing page and no plan to choose.
@@ -118,6 +129,10 @@ The catalog is documented in the [dots-models](https://github.com/dots-ai-labs/d
 - [Fees: the 4% split and the inference fund](docs/fees.md)
 - [Models: picking a model and how the catalog is organized](docs/models.md)
 - [Security: the gate design](docs/security.md)
+- [API reference: authentication, endpoints, errors](docs/api.md)
+- [API examples: curl, Python, and JavaScript](examples/)
+- [Protocol: the fee loop, the gate, and contracts](docs/protocol.md)
+- [Roadmap: built, opening at launch, and after launch](docs/roadmap.md)
 - On the site: [Docs](https://dots.pm/docs), [Protocol](https://dots.pm/protocol), [Developers](https://dots.pm/developers), [Models](https://dots.pm/models)
 
 ## Status
