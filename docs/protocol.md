@@ -19,10 +19,10 @@ When a holder sends a message, the DOTs server runs it against the model the hol
 
 ## The gate
 
-Access is open to any wallet on Robinhood Chain (chain ID 4663): connect a wallet and get a free trial of 50 messages per day without holding $DOTs. Holding at least 1 $DOTs removes the limit (unlimited use).
+Anyone can try DOTs in the web chat with no wallet needed: the free trial is 50 messages per day. Holding at least 1 $DOTs with a connected wallet on Robinhood Chain (chain ID 4663) removes the limit (unlimited use). The API /v1 is holder-only.
 
 - Control of the wallet is proven by signing a message (`personal_sign`). The signature is verified on the server; it is not a transaction and moves no funds.
-- The balance is read from the chain when the session opens and re-checked while the session runs. If it drops below 1 $DOTs, unlimited use ends and the wallet returns to the free trial of 50 messages per day.
+- The balance is read from the chain when the session opens and re-checked while the session runs. If it drops below 1 $DOTs, unlimited use ends and use returns to the free trial of 50 messages per day.
 - There are no accounts and no email. The wallet address is the only identity the protocol uses.
 
 The gate design is documented in full in [security.md](security.md).
