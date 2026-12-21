@@ -18,15 +18,15 @@ To use the chat at dots.pm:
 2. Sign the ownership message the site presents. Signing costs nothing and moves no funds.
 3. The server reads the wallet's $DOTs balance on Robinhood Chain.
 
-If the wallet holds at least 1 $DOTs, the chat opens. If it holds none, the chat stays closed and the site says so directly. There is no waitlist, no approval step, and no account to create.
+If the wallet holds at least 1 $DOTs, the chat is unlimited. If it holds none, the chat opens as a free trial of 50 messages per day. There is no waitlist, no approval step, and no account to create.
 
-The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, the session closes at the next check.
+The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, unlimited use ends at the next check and the wallet returns to the free trial of 50 messages per day.
 
 Notes on the gate:
 
 - The site never asks for a seed phrase or a private key. It only ever requests a signature.
 - One wallet, one session identity. The wallet is the only credential. There is no account.
-- Holding more tokens does not raise limits or unlock extra models. Every holder gets the same catalog and the same terms.
+- Holding more than 1 $DOTs does not raise limits or unlock extra models. Every holder gets the same catalog and the same terms.
 
 ## Per-wallet limits
 
@@ -41,4 +41,4 @@ The limits exist for one reason: the inference fund is paid from trading fees, a
 
 ## What this means in practice
 
-Hold 1 $DOTs and the chat is open, with the full 448 model catalog, at no per-use cost. Heavy use is paced by the rate limit. That pacing is what keeps the inference free for the next holder.
+Connect a wallet and the chat is open as a free trial of 50 messages per day, with the full 448 model catalog, at no per-use cost. Hold 1 $DOTs and the limit is gone: unlimited use. Heavy use by trial wallets is paced by the daily limit. That pacing is what keeps the inference free for the next holder.
