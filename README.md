@@ -7,7 +7,7 @@
 [![Providers](https://img.shields.io/badge/providers-57-4c6a7a)](https://dots.pm/models)
 [![Chain](https://img.shields.io/badge/chain-Robinhood%204663-4c6a7a)](https://dots.pm/protocol)
 [![Trading fee](https://img.shields.io/badge/trading%20fee-4%25-4c6a7a)](https://dots.pm/protocol)
-[![Status](https://img.shields.io/badge/status-pre--launch-8a6d1d)](https://dots.pm)
+[![Status](https://img.shields.io/badge/status-live-brightgreen)](https://dots.pm)
 
 Every major model in one chat, free for holders: connect your wallet, hold 1 $DOTs, and chat. Trading fees pay for he inference.
 
