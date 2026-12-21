@@ -2,6 +2,10 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-21: Access update: the trial needs no wallet
+
+Trying DOTs no longer requires a wallet. Anyone can open the web chat and use 50 free messages a day, with no wallet needed. Connecting a wallet is now only the holder path: holding 1+ $DOTs gives unlimited use. The API /v1 is holder-only.
+
 ## 2026-12-21: Access update: free trial
 
 DOTs is now open to try without the token: connect a wallet and get 50 free messages per day; holding 1+ $DOTs removes the limit (unlimited use). The gate, catalog (448 models, 57 providers) and fee model (4%: 3% inference fund, 1% Pons) are unchanged.
