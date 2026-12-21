@@ -44,7 +44,7 @@ Artwork of the DOTs chat surface: the mercury drop beside the conversation panel
 
 ![How DOTs works: connect your wallet, hold at least 1 $DOTs, chat free with every major model](assets/how-it-works.png)
 
-Three steps: connect, hold, chat. The gate and the per-wallet limits behind them are explained in [docs/access.md](docs/access.md).
+Three steps: connect, hold, chat. The gate behind them is explained in [docs/access.md](docs/access.md).
 
 ![The DOTs fee loop: trading carries a 4% fee, 3% to the inference fund and 1% to Pons; the fund pays for inference and holders chat free](assets/fee-loop.png)
 
@@ -60,8 +60,8 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 - **Streaming answers.** Responses stream into the conversation as they are generated.
 - **Temporary chats.** A chat marked temporary is not stored in the chat history.
 - **The product mark.** The mercury drop is the DOTs mark; the interface background is a looping video of it.
-- **Equal terms.** Every holder sees the same catalog. Balance size does not raise limits or unlock models.
-- **Server-side limits.** Per-wallet rate limits are enforced on the server, where they cannot be bypassed from the browser.
+- **Equal terms.** Every holder sees the same catalog. Balance size does not unlock models, and there are no per-wallet usage caps.
+- **Server-side gate.** There are no per-wallet usage caps. The holder gate is enforced on the server, where it cannot be bypassed from the browser.
 
 ## How it works
 
@@ -73,14 +73,14 @@ Free means free: no per-wallet usage caps. See [docs/access.md](docs/access.md).
 
 ## Architecture
 
-The application is a small server with a browser client. The browser never holds service credentials and never talks to model endpoints directly. Every request passes through the holder gate and the rate limiter before it reaches the model gateway.
+The application is a small server with a browser client. The browser never holds service credentials and never talks to model endpoints directly. Every request passes through the holder gate before it reaches the model gateway.
 
 ```mermaid
 flowchart LR
     U[Holder browser] --> S[DOTs app server]
     S --> G[Holder gate]
     G --> C[Balance check on Robinhood Chain]
-    G --> L[Per-wallet rate limits]
+        G --> L[Approved request]
     L --> A[Model gateway]
     A --> M[Model catalog: 448 models grouped by provider]
     M --> R[Streamed response]
@@ -94,7 +94,7 @@ Components:
 | Browser client | Renders the single-screen chat, the model picker, and the mercury-drop background video. Holds no service credentials. |
 | App server | Serves the client, owns sessions, and enforces policy before any model call is made. |
 | Holder gate | Verifies the wallet signature and the $DOTs balance. Opens or closes the session. |
-| Rate limiter | Applies per-wallet limits on the server, equal for every holder. |
+| No usage caps | Free means free: no per-wallet usage caps, equal for every holder. |
 | Model gateway | Routes an approved request to the selected model and streams the answer back. |
 | Model catalog | The provider-grouped list of models offered to holders. Maintained as a public record in [dots-models](https://github.com/dots-ai-labs/dots-models). |
 
@@ -102,7 +102,7 @@ Design rules that follow from this shape:
 
 - Policy is enforced on the server, never trusted to the browser.
 - The gate decision comes before the model call, every time.
-- If the gate fails or a limit is reached, the chat returns an explicit status, not a silent error.
+- If the gate fails, the chat returns an explicit status, not a silent error.
 
 ## Fee split
 
@@ -124,7 +124,7 @@ The catalog is documented in the [dots-models](https://github.com/dots-ai-labs/d
 
 ## Documentation
 
-- [Access: the holder gate and per-wallet limits](docs/access.md)
+- [Access: the holder gate](docs/access.md)
 - [Fees: the 4% split and the inference fund](docs/fees.md)
 - [Models: picking a model and how the catalog is organized](docs/models.md)
 - [Security: the gate design](docs/security.md)
@@ -141,7 +141,7 @@ Pre-launch. The chat opens at token launch: Monday, December 21, 2026, 12:00 PM 
 - Chat application at dots.pm (single screen, no landing page)
 - 448 models from 57 providers in one picker
 - Holder gate: hold at least 1 $DOTs
-- Server-side per-wallet rate limits
+- Free means free: no per-wallet usage caps
 - Fee loop from launch: 3% to the inference fund, 1% to Pons
 
 ## Links
