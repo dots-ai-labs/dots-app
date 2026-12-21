@@ -136,7 +136,7 @@ The catalog is documented in the [dots-models](https://github.com/dots-ai-labs/d
 
 ## Status
 
-Pre-launch. The chat opens at token launch: Monday, December 21, 2026, 12:00 PM (America/Caracas). Until then, connecting a wallet verifies the signature, but no session opens, and authenticated API calls are answered with a pre-launch status.
+Live: launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat and the API are open to wallets holding at least 1 $DOTs.
 
 - Chat application at dots.pm (single screen, no landing page)
 - 448 models from 57 providers in one picker
@@ -149,7 +149,7 @@ Pre-launch. The chat opens at token launch: Monday, December 21, 2026, 12:00 PM 
 - Site: [dots.pm](https://dots.pm)
 - X: [@dots_labs](https://x.com/dots_labs)
 - Organization: [github.com/dots-ai-labs](https://github.com/dots-ai-labs)
-- Token: $DOTs on Robinhood Chain (contract address published at launch)
+- Token: $DOTs on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca (also on the protocol page: https://dots.pm/protocol)
 
 ## License
 
