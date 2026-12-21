@@ -2,6 +2,26 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-21: Launch day status
+
+DOTs launched today, Monday, December 21, 2026, at 12:00 PM (America/Caracas), and the platform is stable. This entry records the verified state of the launch at the end of the launch window.
+
+### Launch record
+
+- The $DOTs token is live on Robinhood Chain (4663). Contract: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca, published on the protocol page of dots.pm and in docs/protocol.md of this repository.
+- The holder gate opened at launch: connect a wallet, sign an ownership message, and hold at least 1 $DOTs to open the chat.
+- The tokens held by the dev wallets were burned on launch day, sent to the burn address and out of circulation.
+
+### Platform status
+
+- Chat, model catalog, holder gate and API are live and were verified at repeated checks through the launch window: the status endpoint reports the gate live on chain 4663, inference connected, and the full catalog of 448 models from 57 providers.
+- Every public page of dots.pm (home, protocol, docs, terms, privacy, models, developers, security) serves correctly, with the contract address published and no pre-launch wording remaining.
+- Free means free in production, as designed: no per-wallet usage caps, no accounts, no subscriptions, no per-use charges. Every holder uses the full catalog on the same terms, and the trading fees fund the inference.
+
+### Documentation
+
+- All four repositories of the organization were updated on launch day: this application, the model catalog, the organization hub and the profile, with live status and the contract address throughout.
+
 ## 2026-12-21: Launch
 
 DOTs opens to holders.
