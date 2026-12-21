@@ -9,7 +9,7 @@
 [![Trading fee](https://img.shields.io/badge/trading%20fee-4%25-4c6a7a)](https://dots.pm/protocol)
 [![Status](https://img.shields.io/badge/status-pre--launch-8a6d1d)](https://dots.pm)
 
-Every major model in one chat, free for holders: connect your wallet, hold 1 $DOTs, and chat. Trading fees pay for the inference.
+Every major model in one chat, free for holders: connect your wallet, hold 1 $DOTs, and chat. Trading fees pay for he inference.
 
 DOTs is one chat with every major model, free for holders on Robinhood Chain. Its product is a chat: a single screen with a chat window and a model picker holding 448 models from 57 providers, grouped by provider in one list. Inference is free for holders. No accounts, no subscriptions, no pay-per-use billing. The token's trading fees fund the inference.
 
@@ -69,7 +69,7 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 2. **Hold.** The server checks the wallet's $DOTs balance on Robinhood Chain. At least 1 $DOTs opens the chat.
 3. **Chat.** Pick any model from the catalog and start. The balance is re-checked on a schedule while the session is open.
 
-Free does not mean unlimited: per-wallet rate limits run server-side so the inference fund serves every holder. See [docs/access.md](docs/access.md).
+Free means free: no per-wallet usage caps. See [docs/access.md](docs/access.md).
 
 ## Architecture
 
