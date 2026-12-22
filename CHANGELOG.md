@@ -2,6 +2,13 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-22: Private mode
+
+- Private mode is live in the web chat: a Private toggle next to the model picker. With it on, requests are routed only to endpoints with a zero data retention policy, and DOTs stores nothing from the conversation.
+- 225 of the 448 catalog models have a zero data retention route. In the picker, models without one are marked "No zero data retention route" and cannot be selected while Private mode is on; the server rejects them too.
+- The API accepts the same mode with "private": true in POST /v1/chat/completions (holders only), with the same model restriction.
+- Docs, Privacy and Developers pages updated; the model catalog now marks zero retention models.
+
 ## 2026-12-22: FOMO Team Tag
 
 ### Added
