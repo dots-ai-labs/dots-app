@@ -2,6 +2,13 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-22: FOMO Team Tag
+
+### Added
+
+- FOMO granted DOTs its Team Tag. The $DOTs token page on FOMO now identifies the team behind the project.
+- The product the tag points to is unchanged and live: one chat with 448 models from 57 providers, a free guest trial of 50 messages a day with no wallet, and unlimited chat for wallets holding at least 1 $DOTs.
+
 ## 2026-12-21: Access update: the trial needs no wallet
 
 Trying DOTs no longer requires a wallet. Anyone can open the web chat and use 50 free messages a day, with no wallet needed. Connecting a wallet is now only the holder path: holding 1+ $DOTs gives unlimited use. The API /v1 is holder-only.
