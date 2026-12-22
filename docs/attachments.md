@@ -1,6 +1,6 @@
 # Attachments
 
-Status: in build. Attachments are the next DOTs update and are not live yet.
+Status: live. Attachments shipped on 2026-12-22 and is available in the chat at dots.pm and through the API, as specified below.
 
 ## What it does
 
@@ -18,20 +18,48 @@ A user attaches a file to a chat message and the selected model works on the fil
 
 ## Limits
 
-- Maximum 10 MB per file.
-- Maximum 3 files per message.
-- If a file is longer than the context budget, the model reads the part that fits and the interface says so. Nothing is truncated in silence.
+- At most 3 files per message.
+- Each file is at most 10 MB.
+- Large files are rejected. The limits do not reduce the file or change it: the file either enters the conversation in full or is refused.
+- Images are rejected for models without vision. In the chat, a model without vision is marked so in the picker; on the API, the server refuses the request with an error.
 
-## Model rules
+## API
 
-- An image can only go to a model with vision. If the selected model has no vision, the interface marks it and the server rejects the request. There is no silent fallback to another model.
-- With Private mode on, attachments follow the same rule as text: they are only routed to models with a strict zero data retention route, and images additionally require vision on that route. If no model qualifies, the request is blocked with a clear message.
+Attachments use the same files as content parts in `POST /v1/chat/completions`:
 
-## Privacy
+```json
+{
+  "model": "example-model-with-vision",
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        { "type": "text", "text": "What does this show?" },
+        {
+          "type": "image_url",
+          "image_url": { "url": "data:image/png;base64,..." }
+        }
+      ]
+    }
+  ]
+}
+```
 
-- Attachments are not stored on the server. They are processed in transit for the request that carries them and discarded when the request ends.
-- DOTs does not keep the content of conversations or attachments in any mode.
+- `image_url` is used for images. The API accepts inline data URLs only; external image URLs are rejected.
+- `file` parts are used for text, code and PDF files.
+- The API takes no additional parameter for attachments: attaching a file is the feature.
 
-## Out of scope for this update
+## Behavior in private mode
 
-- Executing attached code. Models review, explain and correct code and return the corrected file; DOTs does not run user code.
+Private mode applies to attachments in the same way as to text: with private mode on, attachments are sent only to a zero data retention route. Models without a zero data retention route are unavailable in private mode, for attachments as for text.
+
+## Security and privacy
+
+- Files are processed in memory for the request and are not stored.
+- PDF text is extracted on the server.
+- Attachments are not code execution. No attached file is run or interpreted as code. Models review and correct code as text, and the corrected content is returned as a download for the user.
+
+## Full specification
+
+- The full specification of the feature is the source code of this repository, including the attachments implementation and its tests. No other document defines the feature.
+- The changelog records the date the feature shipped: `CHANGELOG.md`.
