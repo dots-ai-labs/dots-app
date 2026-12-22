@@ -2,6 +2,13 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-22: Attachments, in build
+
+- The next update is attachments: files enter the chat so models can see them, work on them and return a corrected version for download.
+- Images go to models with vision; text, code and PDF files are read as content. Limits: 10 MB per file, 3 files per message.
+- Attachments are never stored on the server, and Private mode restricts them to strict zero retention routes, same as text.
+- Full specification: docs/attachments.md.
+
 ## 2026-12-22: Private mode
 
 - Private mode is live in the web chat: a Private toggle next to the model picker. With it on, requests are routed only to endpoints with a zero data retention policy, and DOTs stores nothing from the conversation.
