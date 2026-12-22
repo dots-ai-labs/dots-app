@@ -2,6 +2,12 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-22: DOTs Universe
+
+- DOTs Universe is live at dots.pm/universe: a living 3D universe of the full catalog, 448 models from 57 providers.
+- Enter from the landing, where it says Universe.
+- Made by DOTs Models API.
+
 ## 2026-12-22: Attachments
 
 - Attachments are live in the chat: attach images, text and code files, or PDFs, up to 3 files per message and 10 MB each, and the model works with the file in the same conversation.
