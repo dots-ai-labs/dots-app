@@ -19,6 +19,8 @@ The state of DOTs, stated plainly: what is built, what opened at launch, and wha
 
 - Attachments: images, text and code files, and PDFs in the chat, processed in memory and never stored.
 
+- **Web search:** models in the chat can search the web while they answer, with the sources cited in the reply. Web search runs under the same gate as the chat: it is part of the holder session, and the free trial stays as it is.
+
 - DOTs Universe: a living 3D universe of the full catalog at [dots.pm/universe](https://dots.pm/universe).
 
 - The Gateway: an OpenAI-compatible API for holders at [dots.pm/gateway](https://dots.pm/gateway), authenticated by wallet signature with no API keys.
@@ -52,3 +54,5 @@ Monday, December 21, 2026, 12:00 PM (America/Caracas):
 - Token utility, next: the DOTs Card. A payment card for holders is on the roadmap, to be issued with a licensed partner. No date is published until a program agreement is signed.
 
 - **Robinhood listing:** after the token completes its launch phase on Pons, DOTs will apply for listing on Robinhood.
+
+- **Hosted MCP:** a hosted MCP server at dots.pm, so holders can plug DOTs models into their own agents and tools. It authenticates by wallet signature, the same as the Gateway, and runs under the same holder gate. No API keys.
