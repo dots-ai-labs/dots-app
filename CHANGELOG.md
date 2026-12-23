@@ -2,6 +2,12 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-23: Web search
+
+- Web search is live in the chat at dots.pm/chat. A toggle next to the composer lets the model search the web in real time while it answers, and the sources are listed under the reply.
+- Web search is for holders only, under the same server-side gate as the rest of the chat. It switches off in Private mode.
+- The roadmap in this repository now lists web search under "Built and public now". The hosted MCP is next.
+
 ## 2026-12-23: Footer
 
 - A new footer is live across dots.pm: Product, Resources and Legal columns, the contract address bar repeated at the bottom of the page, and the closing line "© 2026 DOTs · Robinhood Chain". Every link in it resolves.
