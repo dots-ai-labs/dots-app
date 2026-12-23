@@ -2,6 +2,10 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-23: Universe growth
+
+The Universe map at dots.pm/universe now holds 98 universes. It started at 30, passed 88 earlier today, and kept growing on its own as visitors used the chat. 28 universes carry recorded activity: 61 model runs across 10 distinct models. Each universe is built from the model sequence its visitor actually used, so the map is the product in use, visible in real time.
+
 ## 2026-12-23: Web search
 
 - Web search is live in the chat at dots.pm/chat. A toggle next to the composer lets the model search the web in real time while it answers, and the sources are listed under the reply.
