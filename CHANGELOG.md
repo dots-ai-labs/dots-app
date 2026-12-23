@@ -2,6 +2,30 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-23: Footer
+
+- A new footer is live across dots.pm: Product, Resources and Legal columns, the contract address bar repeated at the bottom of the page, and the closing line "© 2026 DOTs · Robinhood Chain". Every link in it resolves.
+- The landing mirror in this repository (index.html and style.css at the root) is updated to the exact files served at dots.pm.
+
+## 2026-12-22: Gateway
+
+- The Gateway is live at dots.pm/gateway: an OpenAI-compatible API endpoint at dots.pm/v1 for holders.
+- Authentication is by wallet signature with a nonce; there are no API keys. The gate requires holding at least 1 $DOTs.
+- The model list is public: GET dots.pm/v1/models returns the full catalog of 448 models in the OpenAI list shape.
+
+## 2026-12-22: Landing and chat
+
+- The home page at dots.pm is now an explanatory landing: what DOTs is, how the gate works, and one "Open the chat" action.
+- The chat moved to dots.pm/chat. The model picker starts closed on load.
+
+## 2026-12-22: Contract bar
+
+- The landing carries a contract bar on its first screen: the full $DOTs contract address with a copy button, plus links to X and GitHub. There is no buy button in the bar.
+
+## 2026-12-22: Access model
+
+- The free trial is 50 messages in total, not per day: anyone can open the chat with no wallet and send 50 messages; the next message returns the trial limit. Holding 1+ $DOTs removes the limit. This entry states the live model and supersedes the per-day wording in the entries below.
+
 ## 2026-12-22: Apps
 
 DOTs is installable as a web app from dots.pm/app. Add it to the home screen on Android and iOS, or install it from the browser on Mac, Windows, and Linux. The native apps are built from the same live product: desktop for macOS, Windows, and Linux, mobile for Android and iOS. Google Play and the App Store are next: the developer accounts are in enrollment.
@@ -33,15 +57,15 @@ The top bar now carries a Get the app entry with the Apple, Google Play and Wind
 ### Added
 
 - FOMO granted DOTs its Team Tag. The $DOTs token page on FOMO now identifies the team behind the project.
-- The product the tag points to is unchanged and live: one chat with 448 models from 57 providers, a free guest trial of 50 messages a day with no wallet, and unlimited chat for wallets holding at least 1 $DOTs.
+- The product the tag points to is unchanged and live: one chat with 448 models from 57 providers, a free guest trial of 50 messages in total with no wallet, and unlimited chat for wallets holding at least 1 $DOTs.
 
 ## 2026-12-21: Access update: the trial needs no wallet
 
-Trying DOTs no longer requires a wallet. Anyone can open the web chat and use 50 free messages a day, with no wallet needed. Connecting a wallet is now only the holder path: holding 1+ $DOTs gives unlimited use. The API /v1 is holder-only.
+Trying DOTs no longer requires a wallet. Anyone can open the web chat and use 50 free messages in total, with no wallet needed. Connecting a wallet is now only the holder path: holding 1+ $DOTs gives unlimited use. The API /v1 is holder-only.
 
 ## 2026-12-21: Access update: free trial
 
-DOTs is now open to try without the token: connect a wallet and get 50 free messages per day; holding 1+ $DOTs removes the limit (unlimited use). The gate, catalog (448 models, 57 providers) and fee model (4%: 3% inference fund, 1% Pons) are unchanged.
+DOTs is now open to try without the token: open the chat and get 50 free messages in total; holding 1+ $DOTs removes the limit (unlimited use). The gate, catalog (448 models, 57 providers) and fee model (4%: 3% inference fund, 1% Pons) are unchanged.
 
 ## 2026-12-21: Launch day status
 
@@ -69,7 +93,7 @@ DOTs opens to holders.
 
 ### Added
 
-- Single-screen chat at dots.pm, open to wallets holding at least 1 $DOTs on Robinhood Chain. The first screen is the chat; there is no landing page.
+- Chat at dots.pm, open to wallets holding at least 1 $DOTs on Robinhood Chain.
 - Model picker with the full launch catalog: 448 models from 57 providers, every model available to every holder on the same terms.
 - Holder gate: connect a wallet, sign an ownership message, and hold at least 1 $DOTs to open the chat. Balance re-checked on a schedule during open sessions.
 - OpenAI-compatible API for holders, authenticated by wallet signature or session token, with runnable examples under [examples](examples/).
