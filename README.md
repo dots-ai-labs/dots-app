@@ -154,6 +154,7 @@ Live: launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat a
 - DOTs Universe at dots.pm/universe
 - Private mode and Attachments live in the chat
 - Web search live in the chat for holders, with sources cited under each reply
+- Universe: 98 universes on the map at dots.pm/universe, each built from the models its visitor actually used in the chat.
 - Apps: installable web app and native apps for desktop and mobile
 - 448 models from 57 providers in one picker
 - Holder gate: hold at least 1 $DOTs for unlimited use
