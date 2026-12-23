@@ -2,6 +2,12 @@
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
 
+## 2026-12-22: Apps
+
+DOTs is installable as a web app from dots.pm/app. Add it to the home screen on Android and iOS, or install it from the browser on Mac, Windows, and Linux. The native apps are built from the same live product: desktop for macOS, Windows, and Linux, mobile for Android and iOS. Google Play and the App Store are next: the developer accounts are in enrollment.
+
+The top bar now carries a Get the app entry with the Apple, Google Play and Windows marks, so the downloads read at a glance.
+
 ## 2026-12-22: DOTs Universe
 
 - DOTs Universe is live at dots.pm/universe: a living 3D universe of the full catalog, 448 models from 57 providers.
