@@ -23,6 +23,6 @@ Monday, December 21, 2026, 12:00 PM (America/Caracas):
 
 - **Android app:** coming soon.
 - **iOS app:** coming soon.
-- **DOTs Card:** a credit card for holders, coming soon.
+- Token utility, next: the DOTs Card. A payment card for holders is on the roadmap, to be issued with a licensed partner. No date is published until a program agreement is signed.
 - **Native apps** for macOS, Windows, and Linux.
 - **Robinhood listing:** after the token completes its launch phase on Pons, DOTs will apply for listing on Robinhood.
