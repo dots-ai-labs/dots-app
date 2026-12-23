@@ -60,6 +60,7 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 - **Free trial, no wallet.** The first 50 messages are free for anyone, with no wallet and no account. The limit is a total, not a daily allowance.
 - **Free for holders.** A connected wallet holding at least 1 $DOTs uses the chat at no per-use cost, with no limit.
 - **Private mode.** A toggle in the chat routes requests only to endpoints with a zero data retention policy; DOTs stores nothing from the conversation. Models without a zero retention route are marked and cannot be selected while it is on.
+- **Web search.** A toggle in the chat lets the model search the web while it answers. The sources behind the reply are listed under it, so each claim can be checked where it came from. Web search is for holders only, and it switches off in Private mode.
 - **Attachments.** Attach images, text and code files, or PDFs (up to 3 files per message, 10 MB each) and the model works with the file in the same conversation. Files are processed in memory and never stored.
 - **DOTs Universe.** A living 3D universe of the full catalog at dots.pm/universe.
 - **Gateway.** An OpenAI-compatible API at dots.pm/v1 for holders, authenticated by wallet signature with no API keys. The model list is public at dots.pm/v1/models.
@@ -152,6 +153,7 @@ Live: launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat a
 - Gateway at dots.pm/gateway, with the OpenAI-compatible API at dots.pm/v1
 - DOTs Universe at dots.pm/universe
 - Private mode and Attachments live in the chat
+- Web search live in the chat for holders, with sources cited under each reply
 - Apps: installable web app and native apps for desktop and mobile
 - 448 models from 57 providers in one picker
 - Holder gate: hold at least 1 $DOTs for unlimited use
