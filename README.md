@@ -131,6 +131,10 @@ The catalog carries 448 models from 57 providers at launch: frontier models, mid
 
 The catalog is documented in the [dots-models](https://github.com/dots-ai-labs/dots-models) repository and summarized for users in [docs/models.md](docs/models.md). The live list, in the OpenAI list shape, is public at [dots.pm/v1/models](https://dots.pm/v1/models).
 
+## Testing
+
+Every release passes the Bench before it ships: an autonomous adversarial test run driven by the strongest models in the catalog. Findings are validated with working proofs of concept, fixed, and retested; the release stays blocked until the retest passes. Each release carries its test record. See [Testing](docs/testing.md).
+
 ## Documentation
 
 - [Access: the holder gate](docs/access.md)
@@ -142,6 +146,7 @@ The catalog is documented in the [dots-models](https://github.com/dots-ai-labs/d
 - [API examples: curl, Python, and JavaScript](examples/)
 - [Protocol: the fee loop, the gate, and contracts](docs/protocol.md)
 - [Roadmap: built, opened at launch, and after launch](docs/roadmap.md)
+- [Testing](docs/testing.md)
 - On the site: [Docs](https://dots.pm/docs), [Protocol](https://dots.pm/protocol), [Developers](https://dots.pm/developers), [Models](https://dots.pm/models), [Gateway](https://dots.pm/gateway), [Universe](https://dots.pm/universe)
 
 ## Status
