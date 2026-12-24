@@ -45,7 +45,7 @@ When trading activity is low, or when usage grows faster than the fees that fund
 
 - Per-wallet limits tune down. Holders can send fewer requests per window until capacity recovers.
 - The chat stays free. No holder is asked to pay, buy credits, or subscribe to keep access.
-- The gate does not change. Holding at least 1 $DOTs still opens the chat.
+- The gate does not change. Holding at least 1M $DOTs still opens the chat.
 - The catalog does not shrink into tiers. Every holder keeps access to every model on the same terms.
 
 When trading activity and fees recover, limits tune back up. Limit levels are an operational parameter set by the fund's capacity; they are adjusted without a code release and are not part of the public specification.
