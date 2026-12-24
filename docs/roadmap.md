@@ -60,4 +60,4 @@ Monday, December 21, 2026, 12:00 PM (America/Caracas):
 - **Hosted MCP:** a hosted MCP server at dots.pm, so holders can plug DOTs models into their own agents and tools. It authenticates by wallet signature, the same as the Gateway, and runs under the same holder gate. No API keys.
 
 
-- **Video generation in chat:** create videos from a prompt inside the chat. Coming soon.
+- **Video generation in chat:** create videos from a prompt inside the chat, with Veo 3.1 Lite, Seedance 2.0 Mini and Grok Imagine Video. Holders only.
