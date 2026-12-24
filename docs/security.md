@@ -30,8 +30,8 @@ DOTs does not take custody of anything.
 1. The wallet connects and the site presents an ownership message.
 2. The wallet signs the message. The server verifies the signature against the address.
 3. The server reads the wallet's $DOTs balance on Robinhood Chain.
-4. A balance of at least 1 $DOTs opens a session bound to that wallet address.
-5. During the session, the balance is re-checked on a schedule. If it falls below 1 $DOTs, the session closes at the next check.
+4. A balance of at least 1M $DOTs opens a session bound to that wallet address.
+5. During the session, the balance is re-checked on a schedule. If it falls below 1M $DOTs, the session closes at the next check.
 
 There is no password, no email, and no account record separate from the wallet address. One wallet is one session identity.
 
