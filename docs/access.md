@@ -28,10 +28,10 @@ To get unlimited use in the chat at dots.pm:
 3. The server reads the wallet's $DOTs balance on Robinhood Chain.
 
 
-If the wallet holds at least 1 $DOTs, the chat is unlimited. The free trial is available in the web chat with no wallet needed: 50 messages in total, with the full catalog, at no per-use cost. The API /v1 is holder-only. There is no waitlist, no approval step, and no account to create.
+If the wallet holds at least 1M $DOTs, the chat is unlimited. The free trial is available in the web chat with no wallet needed: 50 messages in total, with the full catalog, at no per-use cost. The API /v1 is holder-only. There is no waitlist, no approval step, and no account to create.
 
 
-The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, unlimited use ends at the next check and use returns to the free trial of 50 messages in total.
+The balance is re-checked on a schedule during an open session. If the balance falls below 1M $DOTs, unlimited use ends at the next check and use returns to the free trial of 50 messages in total.
 
 
 Notes on the gate:
@@ -40,7 +40,7 @@ Notes on the gate:
 
 - One wallet, one session identity. The wallet is the only credential. There is no account.
 
-- Holding more than 1 $DOTs does not raise limits or unlock extra models. Every holder gets the same catalog and the same terms.
+- Holding more than 1M $DOTs does not raise limits or unlock extra models. Every holder gets the full catalog and the same terms.
 
 
 ## Per-wallet limits
@@ -63,4 +63,4 @@ The limits exist for one reason: the inference fund is paid from trading fees, a
 ## What this means in practice
 
 
-Open the web chat and try DOTs with no wallet needed: the free trial is 50 messages in total, with the full 448 model catalog, at no per-use cost. Hold 1 $DOTs and the limit is gone: unlimited use. Trial use is capped at 50 messages in total. That cap is what keeps the inference free for the next holder.
+Open the web chat and try DOTs with no wallet needed: the free trial is 50 messages in total, with the full 448 model catalog, at no per-use cost. Hold 1M $DOTs and the limit is gone: unlimited use. Trial use is capped at 50 messages in total. That cap is what keeps the inference free for the next holder.
