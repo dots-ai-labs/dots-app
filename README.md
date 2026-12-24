@@ -10,16 +10,16 @@
 [![Trading fee](https://img.shields.io/badge/trading%20fee-4%25-4c6a7a)](https://dots.pm/protocol)
 [![Status](https://img.shields.io/badge/status-live-brightgreen)](https://dots.pm)
 
-Every major model in one chat, free for holders: connect your wallet, hold 1 $DOTs, and chat. Trading fees pay for the inference.
+Every major model in one chat, free for holders: connect your wallet, hold 1M+ $DOTs, and chat. Trading fees pay for the inference.
 
 DOTs is one chat with every major model, free for holders on Robinhood Chain. Its product is a chat: a single screen with a chat window and a model picker holding 448 models from 57 providers, grouped by provider in one list. Inference is free for holders. No accounts, no subscriptions, no pay-per-use billing. The token's trading fees fund the inference.
 
-Anyone can try DOTs with no wallet: the first 50 messages are free. Holding at least 1 $DOTs removes the limit.
+Anyone can try DOTs with no wallet: the first 50 messages are free. Holding 1M+ $DOTs removes the limit.
 
 ## Quickstart
 
 1. Open [dots.pm](https://dots.pm) and open the chat. With no wallet, the first 50 messages are free.
-2. For unlimited use, connect a wallet on Robinhood Chain and hold at least 1 $DOTs in that wallet. The balance is checked on-chain.
+2. For unlimited use, connect a wallet on Robinhood Chain and hold at least 1,000,000 $DOTs (1M+) in that wallet. The balance is checked on-chain.
 3. Sign the connect message with your wallet. The signature proves you control the address; it is not a transaction and moves no funds.
 4. Pick any model from the picker and write. There is no per-message price.
 
@@ -35,30 +35,30 @@ The chat in its opening state: headline, the mercury drop, the conversation area
 
 ![The DOTs model picker open at dots.pm, showing the Anthropic group with Claude Opus 5.5 selected](assets/screenshot-picker.png)
 
-The model picker open on the Anthropic group. The full catalog is 448 models from 57 providers, in one list, grouped by provider.
+The model picker open on the Anthropic group. The full catalog is 448 models from 57 providers, in one list, on the same terms for every holder.
 
 ## Interface artwork
 
 ![The DOTs chat artwork: a mercury drop deforming beside the chat panel](assets/chat-art.png)
 
-Artwork of the DOTs chat surface: the mercury drop beside the conversation panel. The working product is the chat in the screenshots above, not a concept render.
+Artwork of the DOTs chat surface: the mercury drop beside the conversation panel. The working product is the chat itself at [dots.pm/chat](https://dots.pm/chat).
 
 ## How DOTs works
 
-![How DOTs works: connect your wallet, hold at least 1 $DOTs, chat free with every major model](assets/how-it-works.png)
+![How DOTs works: connect your wallet, hold 1M+ $DOTs, chat free with every major model](assets/how-it-works.png)
 
 Three steps: connect, hold, chat. The gate behind them is explained in [docs/access.md](docs/access.md).
 
-![The DOTs fee loop: trading carries a 4% fee, 3% to the inference fund and 1% to Pons; the fund pays for holder inference](assets/fee-loop.png)
+![The DOTs fee loop: trading carries a 4% fee, 3% to the inference fund and 1% to Pons; the fund pays for inference and holders chat free](assets/fee-loop.png)
 
-The fee loop: trading funds the inference that holders use for free. The full split is in the Fee split section below.
+The fee loop: trading funds the inference that holders use for free. The full split is in the Fee split section of this page and in [docs/protocol.md](docs/protocol.md).
 
 ## Features
 
 - **Landing plus chat.** The home page at dots.pm explains the product and carries the full contract address and a copy button on the first screen.
 - **One catalog.** 448 models from 57 providers at launch, grouped by provider in a single picker.
 - **Free trial, no wallet.** The first 50 messages are free for anyone, with no wallet and no account.
-- **Free for holders.** A connected wallet holding at least 1 $DOTs uses the chat at no per-use cost, with no usage caps.
+- **Free for holders.** A connected wallet holding 1M+ $DOTs uses the chat at no per-use cost, with no usage caps.
 - **Private mode.** A toggle in the chat routes requests only to endpoints with a zero data retention policy.
 - **Web search.** A toggle in the chat lets the model search the web while it answers. The sources behind each reply are shown under it.
 - **Attachments.** Attach images, text and code files, or PDFs (up to 3 files per message, 10 MB each).
@@ -71,12 +71,12 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 - **The product mark.** The mercury drop is the DOTs mark; the interface background is a looping video of the drop deforming.
 - **Equal terms.** Every holder sees the same catalog. Balance size does not unlock models, and there are no per-wallet usage caps.
 - **Server-side gate.** There are no per-wallet usage caps. The holder gate is enforced on the server, never trusted to the browser.
-- **The Bench.** A public, holder-gated security check on dots.pm, and the first section of the landing page. A holder connects a wallet holding at least 1 $DOTs, submits the address of their own app, and receives a fast surface check with a clear report of what was found, how serious it is, and where it sits. Every DOTs release passes The Bench before it ships.
+- **The Bench.** A public, holder-gated security check on dots.pm, and the first section of the landing page. A holder connects a wallet holding 1M+ $DOTs, submits the address of their own app, and receives a fast surface check with a clear report of what was found, how serious it is, and where it sits. Every DOTs release passes The Bench before it ships.
 
 ## How it works
 
 1. **Connect.** The wallet is the only credential. A signature proves ownership; no account is created.
-2. **Hold.** The server checks the wallet's $DOTs balance on Robinhood Chain. At least 1 $DOTs opens unlimited use.
+2. **Hold.** The server checks the wallet's $DOTs balance on Robinhood Chain. Holding 1M+ $DOTs opens unlimited use.
 3. **Chat.** Pick any model from the catalog and start. The balance is re-checked on a schedule while you chat.
 
 Free means free: no per-wallet usage caps. See [docs/access.md](docs/access.md).
@@ -138,29 +138,41 @@ Every release passes the Bench before it ships: an autonomous adversarial test r
 
 ## Documentation
 
-- [Docs](https://dots.pm/docs): the protocol, the access gate, fees, and the model catalog.
-- [Protocol](https://dots.pm/protocol): the token, the fee, and the holder access rule.
-- [Access](docs/access.md): how the holder gate works and what it checks.
-- [Fees](docs/fees.md): the 4% trading fee, the split, and what happens if the inference fund runs low.
-- [Models](docs/models.md): the catalog, how it is maintained, and where the live list is served.
+- [Access: the holder gate](docs/access.md)
+- [Fees: the 4% split and the inference fund](docs/fees.md)
+- [Models: picking a model and how the catalog is organized](docs/models.md)
+- [Security: the gate design](docs/security.md)
+- [Attachments: files in the chat](docs/attachments.md)
+- [API reference: authentication, endpoints, errors](docs/api.md)
+- [API examples: curl, Python, and JavaScript](examples/)
+- [Protocol: the fee loop, the gate, and contracts](docs/protocol.md)
+- [Roadmap: built, opened at launch, and after launch](docs/roadmap.md)
+- [Testing](docs/testing.md)
 
 On the site: [Docs](https://dots.pm/docs), [Protocol](https://dots.pm/protocol), [Developers](https://dots.pm/developers), [Models](https://dots.pm/models), [Gateway](https://dots.pm/gateway), [Universe](https://dots.pm/universe).
 
 ## Status
 
-- **Live:** launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat and the API are open to wallets holding at least 1 $DOTs, and anyone can try the chat with 50 free messages and no wallet.
-- **Universe:** 98 universes on the map at dots.pm/universe, each built from the models its visitor actually used in the chat.
-- **Release:** v1.1.0
-- **Release notes:** [CHANGELOG.md](CHANGELOG.md)
-- **Release testing:** see [Testing](#testing)
-- **Security:** [dots.pm/security](https://dots.pm/security)
+- Live: launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat and the API are open to wallets holding 1M+ $DOTs, and anyone can try the chat with 50 free messages and no wallet.
+  - Landing at dots.pm, with the full contract address and a copy button on the first screen
+  - Chat at dots.pm/chat
+  - Gateway at dots.pm/gateway, with the OpenAI-compatible API at dots.pm/v1
+  - DOTs Universe at dots.pm/universe
+  - Private mode and Attachments live in the chat
+  - Web search live in the chat for holders, with sources cited under each reply
+  - Universe: 98 universes on the map at dots.pm/universe, each built from the models its visitor actually used in the chat.
+  - Apps: installable web app and native apps for desktop and mobile
+  - 448 models from 57 providers in one picker
+  - Holder gate: hold 1M+ $DOTs for unlimited use
+  - Free means free: no per-wallet usage caps
+  - Fee loop from launch: 3% to the inference fund, 1% to Pons
 
 ## Links
 
 - Site: [dots.pm](https://dots.pm)
 - Chat: [dots.pm/chat](https://dots.pm/chat)
 - Gateway: [dots.pm/gateway](https://dots.pm/gateway)
-- X: [x.com/dots_labs](https://x.com/dots_labs)
+- X: [@dots_labs](https://x.com/dots_labs)
 - DexScreener: [DOTs/ETH pair](https://dexscreener.com/robinhood/0xb05476005f0485207f1fc83346978100b1f1a2bd1e39a0d73986e9d3ba2509c6) on Uniswap v4 on Robinhood Chain. The Enhanced Token Info profile is complete, with the token icon, header banner, description, and links to dots.pm, GitHub, and X.
 - Organization: [github.com/dots-ai-labs](https://github.com/dots-ai-labs)
 - Token: $DOTs on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca (also on the protocol page: https://dots.pm/protocol)
