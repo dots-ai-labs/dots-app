@@ -8,18 +8,18 @@
 [![Providers](https://img.shields.io/badge/providers-57-4c6a7a)](https://dots.pm/models)
 [![Chain](https://img.shields.io/badge/chain-Robinhood%204663-4c6a7a)](https://dots.pm/protocol)
 [![Trading fee](https://img.shields.io/badge/trading%20fee-4%25-4c6a7a)](https://dots.pm/protocol)
-[![Status](https://img.shields.io/badge/status-live-brightgreen)](https://dots.pm)
+[![Status](https://img.shields.io/bade/status-live-brightgreen)](https://dots.pm)
 
-Every major model in one chat, free for holders: connect your wallet, hold 1 $DOTs, and chat. Trading fees pay for the inference.
+Every major model in one chat, free for holders: connect your wallet, hold 1M $DOTs, and chat. Trading fees pay for the inference.
 
 DOTs is one chat with every major model, free for holders on Robinhood Chain. Its product is a chat: a single screen with a chat window and a model picker holding 448 models from 57 providers, grouped by provider in one list. Inference is free for holders. No accounts, no subscriptions, no pay-per-use billing. The token's trading fees fund the inference.
 
-Anyone can try DOTs with no wallet: the first 50 messages are free. Holding at least 1 $DOTs removes the limit.
+Anyone can try DOTs with no wallet: the first 50 messages are free. Holding at least 1M $DOTs removes the limit.
 
 ## Quickstart
 
 1. Open [dots.pm](https://dots.pm) and open the chat. With no wallet, the first 50 messages are free.
-2. For unlimited use, connect a wallet on Robinhood Chain and hold at least 1 $DOTs in that wallet. The balance is checked on-chain.
+2. For unlimited use, connect a wallet on Robinhood Chain and hold at least 1M $DOTs in that wallet. The balance is checked on-chain.
 3. Sign the connect message with your wallet. The signature proves you control the address; it is not a transaction and moves no funds.
 4. Pick any model from the picker and write. There is no per-message price.
 
@@ -45,7 +45,7 @@ Artwork of the DOTs chat surface: the mercury drop beside the conversation panel
 
 ## How DOTs works
 
-![How DOTs works: connect your wallet, hold at least 1 $DOTs, chat free with every major model](assets/how-it-works.png)
+![How DOTs works: connect your wallet, hold at least 1M $DOTs, chat free with every major model](assets/how-it-works.png)
 
 Three steps: connect, hold, chat. The gate behind them is explained in [docs/access.md](docs/access.md).
 
@@ -58,7 +58,7 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 - **Landing plus chat.** The home page at dots.pm explains the product and carries the full contract address and a copy button on the first screen.
 - **One catalog.** 448 models from 57 providers at launch, grouped by provider in a single picker.
 - **Free trial, no wallet.** The first 50 messages are free for anyone, with no wallet and no account.
-- **Free for holders.** A connected wallet holding at least 1 $DOTs uses the chat at no per-use cost, with no usage caps.
+- **Free for holders.** A connected wallet holding at least 1M $DOTs uses the chat at no per-use cost, with no usage caps.
 - **Private mode.** A toggle in the chat routes requests only to endpoints with a zero data retention policy.
 - **Web search.** A toggle in the chat lets the model search the web while it answers. The sources behind each reply are shown under it.
 - **Attachments.** Attach images, text and code files, or PDFs (up to 3 files per message, 10 MB each).
@@ -71,12 +71,12 @@ The fee loop: trading funds the inference that holders use for free. The full sp
 - **The product mark.** The mercury drop is the DOTs mark; the interface background is a looping video of the drop deforming.
 - **Equal terms.** Every holder sees the same catalog. Balance size does not unlock models, and there are no per-wallet usage caps.
 - **Server-side gate.** There are no per-wallet usage caps. The holder gate is enforced on the server, never trusted to the browser.
-- **The Bench.** A public, holder-gated security check on dots.pm, and the first section of the landing page. A holder connects a wallet holding at least 1 $DOTs, submits the address of their own app, and receives a fast surface check with a clear report of what was found, how serious it is, and where it sits. Every DOTs release passes The Bench before it ships.
+- **The Bench.** A public, holder-gated security check on dots.pm, and the first section of the landing page. A holder connects a wallet holding at least 1M $DOTs, submits the address of their own app, and receives a fast surface check with a clear report of what was found, how serious it is, and where it sits. Every DOTs release passes The Bench before it ships.
 
 ## How it works
 
 1. **Connect.** The wallet is the only credential. A signature proves ownership; no account is created.
-2. **Hold.** The server checks the wallet's $DOTs balance on Robinhood Chain. At least 1 $DOTs opens unlimited use.
+2. **Hold.** The server checks the wallet's $DOTs balance on Robinhood Chain. At least 1M $DOTs opens unlimited use.
 3. **Chat.** Pick any model from the catalog and start. The balance is re-checked on a schedule while you chat.
 
 Free means free: no per-wallet usage caps. See [docs/access.md](docs/access.md).
@@ -163,7 +163,7 @@ On the site: [Docs](https://dots.pm/docs), [Protocol](https://dots.pm/protocol),
   - Universe: 98 universes on the map at dots.pm/universe, each built from the models its visitor actually used in the chat.
   - Apps: installable web app and native apps for desktop and mobile
   - 448 models from 57 providers in one picker
-  - Holder gate: hold at least 1 $DOTs for unlimited use
+  - Holder gate: hold at least 1M $DOTs for unlimited use
   - Free means free: no per-wallet usage caps
   - Fee loop from launch: 3% to the inference fund, 1% to Pons
 
