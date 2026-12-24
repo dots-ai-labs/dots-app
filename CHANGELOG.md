@@ -1,6 +1,12 @@
 # Changelog
 
 All notable changes to dots-app are recorded here, newest first. Entries are added when a change ships. Nothing is backdated.
+## 2026-12-24: Holder gate raised to 1M $DOTs
+
+### Changed
+
+- Holder gate now requires at least 1M $DOTs.
+
 
 ## 2026-12-23: Universe growth
 
@@ -34,7 +40,7 @@ The Universe map at dots.pm/universe now holds 98 universes. It started at 30, p
 
 ## 2026-12-22: Access model
 
-- The free trial is 50 messages in total, not per day: anyone can open the chat with no wallet and send 50 messages; the next message returns the trial limit. Holding 1+ $DOTs removes the limit. This entry states the live model and supersedes the per-day wording in the entries below.
+- The free trial is 50 messages in total, not per day: anyone can open the chat with no wallet and send 50 messages; the next message returns the trial limit. Holding 1M+ $DOTs removes the limit. This entry states the live model and supersedes the per-day wording in the entries below.
 
 ## 2026-12-22: Apps
 
